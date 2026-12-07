@@ -41,8 +41,12 @@ const Contact = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
+    const name = form.name.trim();
+    const email = form.email.trim();
+    const message = form.message.trim();
+
     // Basic form validation
-    if (!form.name || !form.email || !form.message) {
+    if (!name || !email || !message) {
       alert("Please fill in all fields!");
       return;
     }
@@ -55,12 +59,14 @@ const Contact = () => {
         SERVICE_ID,
         CONTACT_TEMPLATE_ID,
         {
-          from_name: form.name,
+          from_name: name,
           to_name: "Shreyas Mastery",
-          from_email: form.email,
+          from_email: email,
           to_email: "shreyasmahajan0306@gmail.com",
-          message: form.message,
-          reply_to: form.email,
+          user_email: email,
+          email: email,
+          message: message,
+          reply_to: email,
         },
         PUBLIC_KEY
       );
@@ -70,11 +76,14 @@ const Contact = () => {
         SERVICE_ID,
         AUTOREPLY_TEMPLATE_ID,
         {
-          to_name: form.name,
-          to_email: form.email,
+          to_name: name,
+          to_email: email,
+          user_email: email,
+          email: email,
+          from_email: "shreyasmahajan0306@gmail.com",
           from_name: "Shreyas Mastery",
           reply_to: "shreyasmahajan0306@gmail.com",
-          message: form.message,
+          message: message,
         },
         PUBLIC_KEY
       );
@@ -90,11 +99,11 @@ const Contact = () => {
   };
 
   return (
-    <div className="flex flex-col w-250 min-h-[auto]">
-      <div className="xl:mt-12 flex xl:flex-row flex-col-reverse gap-10 overflow-hidden">
+    <div className="flex flex-col w-full min-h-[auto]">
+      <div className="lg:mt-12 flex lg:flex-row flex-col-reverse gap-10 overflow-hidden">
         <motion.div
           variants={slideIn("left", "tween", 0.2, 1)}
-          className="flex-[0.75] bg-black-100 p-8 rounded-2xl"
+          className="lg:flex-[0.75] w-full bg-black-100 p-8 rounded-2xl"
         >
           <p className={styles.sectionSubText}>Get in touch</p>
           <h3 className={styles.sectionHeadText}>Contact.</h3>
@@ -140,7 +149,8 @@ const Contact = () => {
 
             <button
               type="submit"
-              className="bg-tertiary py-3 px-8 rounded-xl outline-none w-fit text-white font-bold shadow-md shadow-primary"
+              disabled={loading}
+              className="bg-tertiary py-3 px-8 rounded-xl outline-none w-fit text-white font-bold shadow-md shadow-primary disabled:opacity-60"
             >
               {loading ? "Sending..." : "Send"}
             </button>
@@ -149,7 +159,7 @@ const Contact = () => {
 
         <motion.div
           variants={slideIn("right", "tween", 0.2, 1)}
-          className="xl:flex-1 xl:h-auto md:h-[550px] h-[350px]"
+          className="lg:flex-1 lg:h-auto md:h-[550px] h-[350px] w-full"
         >
           <EarthCanvas />
         </motion.div>

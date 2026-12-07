@@ -25,10 +25,16 @@ import meta from "./company/meta.png";
 import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
+import yugayatra from "./company/yugayatra.png";
 
-import silent_classrooms from "./silent_classrooms_ui.png";
-import taxwise_ai from "./taxwise_ai_ui.png";
-import orgmind from "./orgmind_ui.png";
+import silent_classrooms from "./silent_classrooms_ui.jpg";
+import taxwise_ai from "./taxwise_ai_ui.jpg";
+import curastyl from "./curastyl.jpg";
+import rag_ai from "./rag_ai_ui.jpg";
+import sujata_deshmukh from "./sujata_deshmukh.webp";
+import joshua_michael from "./joshua_michael.jpg";
+import veer_bhadrarao from "./veer_bhadrarao.jpg";
+const orgmind = curastyl;
 
 export {
   logo,
@@ -56,7 +62,13 @@ export {
   shopify,
   starbucks,
   tesla,
+  yugayatra,
   silent_classrooms,
   taxwise_ai,
+  rag_ai,
   orgmind,
+  curastyl,
+  sujata_deshmukh,
+  joshua_michael,
+  veer_bhadrarao,
 };

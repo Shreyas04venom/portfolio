@@ -20,9 +20,14 @@ import {
   starbucks,
   tesla,
   shopify,
+  yugayatra,
   silent_classrooms,
   taxwise_ai,
-  orgmind,
+  rag_ai,
+  curastyl,
+  sujata_deshmukh,
+  joshua_michael,
+  veer_bhadrarao,
   threejs,
 } from "../assets";
 import { interleaveAttributes } from "three/examples/jsm/utils/BufferGeometryUtils.js";
@@ -147,6 +152,20 @@ const experiences = [
   },
   
   {
+    title: "INSPIRE Awards MANAK Competition",
+    company_name: "Inspire-Manak",
+    icon: meta,
+    iconBg: "#FFFFFF",
+    date: "Feb 2021",
+    points: [
+      "I am thrilled to share my experience in the INSPIRE Awards – MANAK Competition, a national initiative by the Department of Science & Technology (DST) and the National Innovation Foundation (NIF). The program promotes creativity and innovation among students by encouraging them to develop ideas that address real-world challenges.",
+      "My journey began with the idea of 'The Two-Way Tweezer', a tool designed to safely lift heavy and hot pots, solving a common household issue. This innovative concept was recognized at the Taluka Level, and after refining my presentation and idea, I advanced to the District Level. These stages helped me understand the fundamentals of idea validation and taught me how to present my solution effectively to a panel of judges.",
+      "At the State-Level Practice Camp in Gujarat, I worked under the guidance of experienced mentors to improve my project's prototype and align it with real-world needs.This stage was a game-changer for me as I learned Prototype Development, Business Thinking, Presentation Skills, etc ",
+      "Participating in code reviews and providing constructive feedback to other developers.",
+    ],
+  },
+  
+  {
     title: "Certified in Computerised Accounting with GST ",
     company_name: "Tally",
     icon: shopify,
@@ -160,16 +179,17 @@ const experiences = [
     ],
   },
   {
-    title: "INSPIRE Awards MANAK Competition",
-    company_name: "Inspire-Manak",
-    icon: meta,
+    title: "Software Engineer Intern",
+    company_name: "YugaYatra Retail (OPC) Private Ltd",
+    icon: yugayatra,
     iconBg: "#FFFFFF",
-    date: "Feb 2021",
+    date: "Apr 2026 - Jun 2026",
     points: [
-      "I am thrilled to share my experience in the INSPIRE Awards – MANAK Competition, a national initiative by the Department of Science & Technology (DST) and the National Innovation Foundation (NIF). The program promotes creativity and innovation among students by encouraging them to develop ideas that address real-world challenges.",
-      "My journey began with the idea of 'The Two-Way Tweezer', a tool designed to safely lift heavy and hot pots, solving a common household issue. This innovative concept was recognized at the Taluka Level, and after refining my presentation and idea, I advanced to the District Level. These stages helped me understand the fundamentals of idea validation and taught me how to present my solution effectively to a panel of judges.",
-      "At the State-Level Practice Camp in Gujarat, I worked under the guidance of experienced mentors to improve my project's prototype and align it with real-world needs.This stage was a game-changer for me as I learned Prototype Development, Business Thinking, Presentation Skills, etc ",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Collaborated remotely with the YugaYatra team on the development, testing, and evaluation of a matrimonial platform project.",
+      "Conducted end-to-end platform testing across trial and deployment phases—identifying bugs, reporting usability issues, and validating application features.",
+      "Performed competitor analysis of leading matrimonial platforms and suggested feature enhancements, workflow improvements, and UI/UX recommendations.",
+      "Leveraged AI-powered tools to research product ideas, analyze user requirements, and contribute to discussions on user onboarding, authentication workflows, and payment processes.",
+      "Completed the 3-month internship program (Intern ID: 280400749) and continue to support the project with product feedback, testing, and feature improvement suggestions.",
     ],
   },
 ];
@@ -177,35 +197,36 @@ const experiences = [
 const testimonials = [
   {
     testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Rodrigues",
+      "Shreyas puts genuine effort into his Computer Engineering projects. In his third year, his habit of turning ideas into clean, working applications really stands out.",
+    name: "Sujata Deshmukh",
     designation: "HOD",
-    company: "ECS",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
+    company: "CE",
+    image: sujata_deshmukh,
   },
   {
     testimonial:
-      "I've never met a student who truly cares about their carrier and future' success like Shreyas does.",
+      "Shreyas has strong Python fundamentals and a practical mindset. He asks thoughtful questions in class and backs them up by building real projects on his own.",
     name: "Joshua Micheal",
     designation: "Teacher",
     company: "Python",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
+    image: joshua_michael,
   },
   {
     testimonial:
-      "As a 1st year engineeering student, this thing is very imapactful.",
-    name: "Lisa Rebello",
-    designation: "HOD",
-    company: "Computer",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
+      "As a third-year engineering student, Shreyas balances technical logic with good design sense. He cares about layout, usability, and making interfaces easy to follow.",
+    name: "Veer Bhadrarao",
+    designation: "Teacher",
+    company: "Design",
+    image: veer_bhadrarao,
   },
 ];
 
 const projects = [
   {
-    name: " Silent Classrooms",
+    name: "Silent Classrooms",
+    subtitle: "AI Inclusive Classroom Assistant",
     description:
-      "Silent Classrooms is an AI-powered web application designed to make classroom learning accessible and effective for students with hearing impairments. Traditional education systems rely heavily on spoken communication, which creates a major barrier for deaf and hard-of-hearing students in understanding concepts in real time.",
+      "Silent Classrooms is an AI-powered web application designed to make classroom learning accessible and effective for students with hearing impairments through real-time captioning, sign language translation, and intelligent concept summarization.",
     tags: [
       {
         name: "GEMINI API",
@@ -222,11 +243,67 @@ const projects = [
     ],
     image: silent_classrooms,
     source_code_link: "https://github.com/Shreyas04venom/silence-classroom.git",
+    live_link: "https://silence-classroom.agnidev.me",
+  },
+  {
+    name: "RAG AI — AgniDev",
+    subtitle: "Retrieval-Augmented Generation AI System",
+    description:
+      "An AI knowledge assistant that combines document retrieval with LLM generation to provide context-aware and reliable answers from a custom knowledge base.",
+    tags: [
+      {
+        name: "RAG",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "LLMs",
+        color: "green-text-gradient",
+      },
+      {
+        name: "Vector Database",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "Embeddings",
+        color: "orange-text-gradient",
+      },
+      {
+        name: "React/Next.js",
+        color: "blue-text-gradient",
+      },
+    ],
+    image: rag_ai,
+    source_code_link: "https://github.com/Shreyas04venom",
+    live_link: "https://rag-agnidev.vercel.app",
+  },
+  {
+    name: "Curastyl",
+    subtitle: "AI Knowledge & Decision Platform",
+    description:
+      "Curastyl is an AI-powered enterprise platform that centralizes organizational knowledge and enhances decision-making through intelligent search, decision tracking, and expert discovery with scalable full-stack workflows.",
+    tags: [
+      {
+        name: "Edge Functions",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "SUPABASE",
+        color: "green-text-gradient",
+      },
+      {
+        name: "GEMINI API",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: curastyl,
+    source_code_link: "https://github.com/Shreyas04venom/curastyl-pitchX-VCET.git",
+    live_link: "https://curastyl-vcet.vercel.app",
   },
   {
     name: "Taxwise AI",
+    subtitle: "Conversational Tax & GST Assistant",
     description:
-      "Tax-Wise AI is a chatbot-style tool that assists users in understanding taxation concepts. It provides quick explanations, answers tax-related queries, and breaks down topics in a simplified manner. The project focuses on making financial and GST knowledge accessible for students and beginners through an AI-based conversational interface.",
+      "Tax-Wise AI is an interactive chatbot that simplifies taxation concepts, provides instant tax answers, and breaks down complex financial topics for students and beginners.",
     tags: [
       {
         name: "OCR",
@@ -243,27 +320,7 @@ const projects = [
     ],
     image: taxwise_ai,
     source_code_link: "https://github.com/Shreyas04venom/taxwise.git",
-  },
-  {
-    name: "OrgMind",
-    description:
-      "OrgMind is an AI-powered enterprise platform that centralizes organizational knowledge and enhances decision-making through intelligent search, decision tracking, and expert discovery. It uses AI-driven workflows and a scalable full-stack architecture to improve productivity and reduce information silos across teams.",
-    tags: [
-      {
-        name: "Edge Functions",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "SUPABASE",
-        color: "green-text-gradient",
-      },
-      {
-        name: "GEMINI API",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: orgmind,
-    source_code_link: "https://github.com/Shreyas04venom/orgMind.git",
+    live_link: "https://github.com/Shreyas04venom/taxwise.git",
   },
 ];
 
